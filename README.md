@@ -2,9 +2,17 @@
 
 三个人用一台电脑、一张棋盘，按黄、蓝、红的顺序轮流行动。游戏可以完全离线运行，无需账号或服务器。
 
-**[下载完整游戏包](https://github.com/luoming483/-/releases/latest)**，选择附件中的 ZIP 文件。完整解压后用 Edge 或 Chrome 双击打开 `历史长流-本地三人版.html`。Windows 用户也可以双击 `启动历史长流.cmd`。如果从仓库下载，选择 **Code → Download ZIP**，解压后打开根目录下的同名网页。
+**[下载 v1.1.0 完整游戏包（ZIP）](https://github.com/luoming483/-/archive/refs/tags/v1.1.0.zip)** · [版本记录](https://github.com/luoming483/-/releases)
+
+解压后在 Edge 或 Chrome 中打开 `历史长流-本地三人版.html`。Windows 用户也可以双击 `启动历史长流.cmd`。如果从仓库下载，选择 **Code → Download ZIP**，解压后打开根目录下的同名网页。
 
 ![三人同屏版开始界面](docs/start.png)
+
+## 放大卡牌
+
+点击市场或玩家面前的牌，左侧显示原卡，右侧用大号中文列出牌名、类型、时代、基础符号、效果和投资奖励。领袖与奇观会自动转正。按 Esc、点击「关闭」或点击窗口外即可返回。查看卡牌不消耗回合。
+
+![金字塔的放大详情](docs/detail.png)
 
 ## 开始一局
 
@@ -31,6 +39,7 @@ npm run build
 
 ```sh
 npm test
+node tests/detail-check.cjs dist/历史长流-本地三人版.html
 node tests/hotseat.cjs dist/历史长流-本地三人版.html --drag --small --endgame
 ```
 
@@ -39,6 +48,7 @@ node tests/hotseat.cjs dist/历史长流-本地三人版.html --drag --small --e
 - `src/App.vue` 和 `src/table.css` 负责开局、玩家面板及玩法说明。
 - `src/local.js` 负责资源加载、发牌、存档及恢复。
 - `src/components/game/` 包含棋盘、回合、卡牌逻辑和弹窗。
+- `src/components/game/dialogs/CardDetail.vue` 和同目录下的 `cardText.js` 负责中文详情排版和逐张说明。修改时请保留牌名索引，构建脚本会检查全部说明是否齐全。
 - `public/assets/cards.json` 定义 67 张卡牌的数据和效果。
 - `public/assets/images/card.json` 将牌名映射到原始图集。
 

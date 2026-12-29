@@ -1,7 +1,6 @@
 import {loadAssets, saveGame} from '../../../local';
 import BaseScene from '../gameobjects/BaseScene';
-import { Card } from '../gameobjects/Card';
-import { useGameResultsDialog } from '../dialogs';
+import { showCardDetail, useGameResultsDialog } from '../dialogs';
 import PlayerState from '../gameobjects/PlayerState';
 import GameView from '../gameobjects/GameView';
 import GameAction from '../gameobjects/GameAction';
@@ -185,34 +184,7 @@ export default class GameScene extends BaseScene {
 
   async activateCard(cardName) {
     this.record('启动了「'+cardName+'」');
-    const details = this.cache.json.get('cards');
-    const bg = this.add
-      .rectangle(0, 0, this.game.config.width, this.game.config.height, 0, 0.7)
-      .setOrigin(0)
-      .setDepth(100);
-    const card = new Card(
-      this,
-      this.game.config.width / 2,
-      this.game.config.height / 2,
-      details.find((detail) => detail.name === cardName),
-    )
-      .setAlpha(0)
-      .setDepth(100);
-    return this.playTween({
-      targets: card,
-      scale: 1.2,
-      alpha: 1,
-      duration: 280,
-      hold: 650,
-      yoyo: true,
-      onStart: () => {
-        card.setAngle(card.displayAngle);
-      },
-      onComplete: () => {
-        card.destroy();
-        bg.destroy();
-      },
-    });
+    await showCardDetail(this, cardName, {active:true, owner:this.current.name+' 正在发动效果'});
   }
 
   omega() {

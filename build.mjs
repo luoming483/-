@@ -1,3 +1,4 @@
+import { cardText } from './src/components/game/dialogs/cardText.js';
 import { mkdir, readFile, writeFile } from 'node:fs/promises';
 import { fileURLToPath } from 'node:url';
 import { resolve } from 'node:path';
@@ -17,6 +18,11 @@ const assets = {
   'card.json': atlas,
   'token.json': await json('images/token.json'),
 };
+const names = assets['cards.json'].map(card => card.name);
+const missing = names.filter(name => !cardText[name]?.trim());
+if (missing.length || names.length !== Object.keys(cardText).length) {
+  throw new Error('Card detail texts do not match card data. Missing: ' + missing.join(', '));
+}
 const files = [
   'images/background.png', 'images/button.png', 'images/icon.png',
   'images/namecard.png', 'images/token.png',

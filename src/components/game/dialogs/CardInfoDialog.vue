@@ -49,7 +49,7 @@ const noSelected = computed(() => {
       </el-table-column>
       <el-table-column label="卡牌" prop="name" width="130" />
       <el-table-column label="类型" prop="type" width="80" />
-      <el-table-column label="效果" prop="effect" show-overflow-tooltip />
+      <el-table-column label="效果" prop="effect" />
     </el-table>
     <template #footer>
       <el-button type="primary" :disabled="noSelected" @click="confirm">确定</el-button>
@@ -62,4 +62,5 @@ const noSelected = computed(() => {
   color: white;
   background: rgba(54, 128, 57, 0.7) !important;
 }
+:deep(.el-table__body .cell){font-size:16px;line-height:1.6;}
 </style>

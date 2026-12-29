@@ -58,11 +58,12 @@ async function run() {
     // Phaser's 5 slots are distributed across a line starting at x=125.
     // Click under the marker so an existing investment does not cover the target.
     await clickCanvas(125 + index*772/5, 159);
-    await page.getByText('看牌中',{exact:true}).waitFor();
-    await page.evaluate(()=>new Promise(resolve=>requestAnimationFrame(()=>requestAnimationFrame(resolve))));
-    if(args.includes('--debug')) await page.screenshot({path:reportFile('preview-'+(await read()).turn)});
-    // Displayed card is 1.2 x 250 x 375 px, rotated for wonders/leaders.
-    await clickCanvas(512, name==='金字塔' ? 502 : 577);
+    const detail = page.getByTestId('card-detail');
+    await detail.getByRole('heading',{name,exact:true}).waitFor();
+    const owner = (await read()).market[index].investor;
+    const action = !owner ? '投资' : owner===(await current.innerText()).trim() ? '完成' : '收购';
+    await clickButton(action,detail);
+    await detail.waitFor({state:'hidden'});
   };
   const invest = async (name,n) => {
     const before = await read();

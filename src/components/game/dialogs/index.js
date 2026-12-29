@@ -1,3 +1,4 @@
+import CardDetail from './CardDetail.vue';
 import 'element-plus/es/components/dialog/style/css';
 import { h, render } from 'vue';
 import SimpleDialog from './SimpleDialog.vue';
@@ -82,4 +83,10 @@ export async function useGameResultsDialog(scene, results, options) {
       ...options,
     });
   });
+}
+
+export function showCardDetail(scene, name, options = {}) {
+  const card = scene.cache.json.get('cards').find(entry => entry.name === name);
+  const image = scene.textures.getBase64('card', name);
+  return createComponent(scene, done => h(CardDetail, {card, image, ...options, onDone: done}));
 }

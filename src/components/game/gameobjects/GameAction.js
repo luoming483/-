@@ -1,6 +1,5 @@
-import { useAttackDialog, useCardInfoDialog, useDialog, useInvestDialog } from '../dialogs';
-import Button from './Button';
-import { Card } from './Card';
+import { showCardDetail, useAttackDialog, useCardInfoDialog, useDialog, useInvestDialog } from '../dialogs';
+import { cardText } from '../dialogs/cardText';
 import { MarketSlot } from './MarketSlot';
 
 export default class GameAction {
@@ -66,38 +65,27 @@ export default class GameAction {
     for (const marker of this.view.playerMarkers.getChildren()) this.bindMarker(marker);
   }
 
-  previewCard(card) {
+  async previewCard(card) {
     const { scene } = this;
+    const { label, reason, action } = this.cardAction(card);
+    const slot = card.owner instanceof MarketSlot ? card.owner : null;
+    const owner = slot
+      ? (slot.investor ? slot.investor.name + ' 已投资' : '市场 · 尚未投资')
+      : card.owner.name + ' 的卡牌';
     scene.previewOpen = true;
+    this.setActionInputs();
     scene.publish();
-    const { width, height } = scene.game.config;
-    const modal = scene.add.rectangle(0, 0, width, height, 0, 0.74).setOrigin(0).setDepth(150).setInteractive();
-    const large = new Card(scene, width / 2, height / 2 - 64, card, false);
-    large.setInteractive().setScale(1.2).setAngle(large.displayAngle).setDepth(151);
-    const buttonY = large.y + large.getBounds().height / 2 + 32;
-    let button;
-    const close = () => {
-      modal.destroy();
-      large.destroy();
-      button?.destroy();
-      help.destroy();
-      scene.previewOpen = false;
-      scene.publish();
-    };
-    modal.on('pointerdown', close);
-    large.on('pointerdown', close);
-
-    const { label, action, reason } = this.cardAction(card);
-    if (action) {
-      button = new Button(scene, large.x, buttonY, 96, 32, label, 0xffffff, '#151923').setDepth(152);
-      button.setOnClick(() => {
-        close();
-        this.perform(action);
+    let confirmed;
+    try {
+      confirmed = await showCardDetail(scene, card.name, {
+        label, owner, price: slot?.resources.count || 0, reason,
       });
+    } finally {
+      scene.previewOpen = false;
+      this.setActionInputs();
+      scene.publish();
     }
-    const help = scene.add.text(large.x, buttonY + (button ? 43 : 0), [reason, '点击空白处返回'].filter(Boolean).join('  ·  '), {
-      fontSize: '18px', color: '#ffffff', fontFamily: 'Microsoft YaHei, sans-serif',
-    }).setOrigin(0.5).setDepth(152);
+    if (confirmed && action) await this.perform(action);
   }
 
   cardAction(card) {
@@ -269,7 +257,7 @@ export default class GameAction {
     if (!cards.length) return;
     const rows = cards.map((card) => {
       const detail = details.find((item) => item.name === card.name);
-      return { ...detail, type: CARD_TYPE_CN[card.type], effect: detail.description || '' };
+      return { ...detail, type: CARD_TYPE_CN[card.type], effect: cardText[card.name] || detail.description || '' };
     });
     return useCardInfoDialog(this.scene, rows, { title });
   }
@@ -358,6 +346,6 @@ const CARD_TYPE_CN = {
   construction: '建筑',
   leader: '领袖',
   military: '部队',
-  knowledge: '科技',
+  knowledge: '知识',
   wonder: '奇观',
 };
