@@ -1,0 +1,867 @@
+[
+  {
+    "age": "S",
+    "type": "government",
+    "name": "狩猎部落",
+    "description": "",
+    "attack": 1
+  },
+  {
+    "age": "S",
+    "type": "government",
+    "name": "工艺部落",
+    "description": "",
+    "industry": 1
+  },
+  {
+    "age": "S",
+    "type": "government",
+    "name": "虔信民族",
+    "description": "",
+    "culture": 1
+  },
+  {
+    "age": "S",
+    "type": "government",
+    "name": "远古贵族",
+    "description": "",
+    "science": 1
+  },
+  {
+    "age": "S",
+    "type": "government",
+    "name": "贸易民族",
+    "description": "",
+    "trade": 1
+  },
+  {
+    "age": "S",
+    "type": "government",
+    "name": "农业社会",
+    "description": "",
+    "harvest": 1
+  },
+  {
+    "age": "A",
+    "type": "construction",
+    "name": "军营",
+    "effect": {
+      "timing": "permanent",
+      "type": "token buff",
+      "tokens": {
+        "defense": 1
+      }
+    },
+    "description": "1防卫符号",
+    "attack": 1
+  },
+  {
+    "age": "A",
+    "type": "knowledge",
+    "name": "兽力耕作",
+    "effect": {
+      "timing": "instant",
+      "type": "gain resources",
+      "provider": "out",
+      "token": "harvest",
+      "ratio": 1
+    },
+    "description": "每有1农业符号, 从场外拿取1资源",
+    "harvest": 1
+  },
+  {
+    "age": "A",
+    "type": "military",
+    "name": "战士",
+    "effect": {
+      "timing": "instant",
+      "type": "attack",
+      "intent": "plunder resources",
+      "resource": 2
+    },
+    "description": "指定一名武力值比你少的玩家, 从他面前抢走2资源",
+    "defense": 1
+  },
+  {
+    "age": "A",
+    "type": "leader",
+    "name": "拉美西斯二世",
+    "effect": {
+      "timing": "turn",
+      "type": "get card",
+      "price": "self",
+      "provider": "market",
+      "cards": ["wonder"]
+    },
+    "description": "将'拉美西斯二世'移出游戏, 从中央排列拿取1未被投资的奇观卡",
+    "industry": 1
+  },
+  {
+    "age": "A",
+    "type": "wonder",
+    "name": "金字塔",
+    "effect": {
+      "timing": "omega",
+      "type": "token buff",
+      "cards": ["wonder"],
+      "ratio": 1,
+      "token": "culture"
+    },
+    "description": "每有1奇观, 额外获得1文化符号"
+  },
+  {
+    "age": "I",
+    "type": "government",
+    "name": "君权神授",
+    "effect": {
+      "timing": "temporary",
+      "type": "token buff",
+      "cards": ["wonder"],
+      "ratio": 1,
+      "token": "attack"
+    },
+    "description": "每有1奇观, 额外获得1军事符号(游戏结束时不生效)",
+    "industry": 1
+  },
+  {
+    "age": "I",
+    "type": "wonder",
+    "name": "空中花园",
+    "effect": {
+      "timing": "omega",
+      "type": "token buff",
+      "cards": ["construction"],
+      "ratio": 1,
+      "token": "culture"
+    },
+    "description": "每有1建筑, 额外获得1文化符号",
+    "industry": 1
+  },
+  {
+    "age": "I",
+    "type": "wonder",
+    "name": "长城",
+    "effect": {
+      "timing": "omega",
+      "type": "token buff",
+      "icons": ["defense"],
+      "ratio": 0.5,
+      "token": "culture"
+    },
+    "description": "每有2防卫符号, 额外获得1文化符号",
+    "defense": 2
+  },
+  {
+    "age": "I",
+    "type": "leader",
+    "name": "亚里士多德",
+    "effect": {
+      "timing": "instant",
+      "type": "get card",
+      "provider": "market",
+      "cards": ["knowledge"]
+    },
+    "description": "从中央牌列拿取1未被投资的知识卡",
+    "science": 2
+  },
+  {
+    "age": "I",
+    "type": "government",
+    "name": "城邦共和",
+    "effect": {
+      "timing": "permanent",
+      "type": "token buff",
+      "tokens": {
+        "trade": 2
+      }
+    },
+    "description": "2贸易符号",
+    "culture": 1
+  },
+  {
+    "age": "I",
+    "type": "knowledge",
+    "name": "铁器",
+    "effect": {
+      "timing": "instant",
+      "type": "get card",
+      "provider": "market",
+      "cards": ["military"]
+    },
+    "description": "拿取中央牌列1未被投资的部队卡",
+    "industry": 1
+  },
+  {
+    "age": "I",
+    "type": "military",
+    "name": "剑士",
+    "effect": {
+      "timing": "instant",
+      "type": "attack",
+      "intent": "destroy card",
+      "cards": ["government"]
+    },
+    "description": "指定一名武力值比你少的玩家, 将最顶层的政体移出游戏",
+    "attack": 1
+  },
+  {
+    "age": "I",
+    "type": "military",
+    "name": "弓箭手",
+    "effect": {
+      "timing": "permanent",
+      "type": "token buff",
+      "tokens": {
+        "defense": 2
+      }
+    },
+    "description": "2防卫符号",
+    "attack": 1
+  },
+  {
+    "age": "I",
+    "type": "leader",
+    "name": "孔子",
+    "effect": {
+      "timing": "turn",
+      "type": "get card",
+      "price": "self",
+      "provider": "market",
+      "cards": ["leader"]
+    },
+    "description": "从中央牌列拿取1未被投资的领袖卡",
+    "culture": 1
+  },
+  {
+    "age": "I",
+    "type": "construction",
+    "name": "神庙",
+    "effect": {
+      "timing": "permanent",
+      "type": "token buff",
+      "tokens": {
+        "culture": 2
+      }
+    },
+    "description": "2文化符号",
+    "culture": 1
+  },
+  {
+    "age": "I",
+    "type": "construction",
+    "name": "灯塔",
+    "effect": {
+      "timing": "permanent",
+      "type": "token buff",
+      "tokens": {
+        "science": 1,
+        "industry": 1
+      }
+    },
+    "description": "1科技符号、1工业符号",
+    "trade": 1
+  },
+  {
+    "age": "I",
+    "type": "knowledge",
+    "name": "哲学",
+    "effect": {
+      "timing": "turn",
+      "type": "get card",
+      "price": "resources",
+      "resources": 3,
+      "provider": "market",
+      "cards": ["knowledge"]
+    },
+    "description": "支付3资源, 拿取中央牌列1未被投资的知识卡",
+    "science": 1
+  },
+  {
+    "age": "II",
+    "type": "construction",
+    "name": "城堡",
+    "effect": {
+      "timing": "temporary",
+      "type": "token buff",
+      "cards": ["military"],
+      "ratio": 1,
+      "token": "attack"
+    },
+    "description": "每有1部队, 额外获得1军事符号(游戏结束时不生效)",
+    "defense": 2
+  },
+  {
+    "age": "II",
+    "type": "wonder",
+    "name": "杰內大清真寺",
+    "effect": {
+      "timing": "omega",
+      "type": "token buff",
+      "cards": ["government"],
+      "ratio": 1,
+      "token": "culture"
+    },
+    "description": "每有1政体, 额外获得1文化符号"
+  },
+  {
+    "age": "II",
+    "type": "knowledge",
+    "name": "灌溉",
+    "effect": {
+      "timing": "instant",
+      "type": "gain resources",
+      "provider": "out",
+      "token": "harvest",
+      "ratio": 1
+    },
+    "description": "每有1农业符号, 从场外拿取1资源",
+    "harvest": 2
+  },
+  {
+    "age": "II",
+    "type": "military",
+    "name": "弩兵",
+    "effect": {
+      "timing": "permanent",
+      "type": "token buff",
+      "tokens": {
+        "defense": 2
+      }
+    },
+    "description": "2防卫符号",
+    "defense": 1,
+    "attack": 1
+  },
+  {
+    "age": "II",
+    "type": "construction",
+    "name": "修道院",
+    "effect": {
+      "timing": "permanent",
+      "type": "token buff",
+      "tokens": {
+        "culture": 1
+      }
+    },
+    "description": "1文化符号",
+    "culture": 2
+  },
+  {
+    "age": "II",
+    "type": "knowledge",
+    "name": "天文学",
+    "effect": {
+      "timing": "instant",
+      "type": "get card",
+      "provider": "deck"
+    },
+    "description": "抽牌库顶的1张牌, 得到那张卡片",
+    "trade": 1
+  },
+  {
+    "age": "II",
+    "type": "government",
+    "name": "封建制度",
+    "effect": {
+      "timing": "temporary",
+      "type": "token buff",
+      "icons": ["harvest"],
+      "ratio": 1,
+      "token": "defense"
+    },
+    "description": "每有1农业符号, 额外获得1防卫符号(游戏结束时不生效)",
+    "industry": 1
+  },
+  {
+    "age": "II",
+    "type": "wonder",
+    "name": "吴哥窟",
+    "effect": {
+      "timing": "omega",
+      "type": "token buff",
+      "icons": ["harvest"],
+      "ratio": 1,
+      "token": "culture"
+    },
+    "description": "每有1农业符号, 额外获得1文化符号",
+    "culture": 2
+  },
+  {
+    "age": "II",
+    "type": "leader",
+    "name": "查士丁尼一世",
+    "effect": {
+      "timing": "instant",
+      "type": "get card",
+      "provider": "market",
+      "cards": ["knowledge", "construction", "government"]
+    },
+    "description": "从中央牌列拿取1未被投资的知识、建筑或政体",
+    "culture": 2
+  },
+  {
+    "age": "II",
+    "type": "leader",
+    "name": "成吉思汗",
+    "effect": {
+      "timing": "permanent",
+      "type": "attack buff"
+    },
+    "description": "每次执行attack(单一玩家/全体)时, 不论有没有成功攻击玩家, 从公共区拿取2资源",
+    "attack": 2
+  },
+  {
+    "age": "II",
+    "type": "government",
+    "name": "官僚体系",
+    "effect": {
+      "timing": "turn",
+      "type": "get card",
+      "provider": "market",
+      "cards": ["government"]
+    },
+    "description": "从中央牌列拿取1未被投资的政体",
+    "science": 1
+  },
+  {
+    "age": "II",
+    "type": "military",
+    "name": "骑士",
+    "effect": {
+      "timing": "instant",
+      "type": "attack",
+      "intent": "destroy card",
+      "cards": ["knowledge", "construction"]
+    },
+    "description": "指定一名武力值比你少的玩家, 将最顶层的知识或者建筑移出游戏(由你选择)",
+    "defense": 1,
+    "attack": 1
+  },
+  {
+    "age": "III",
+    "type": "military",
+    "name": "护卫舰",
+    "effect": {
+      "timing": "temporary",
+      "type": "token buff",
+      "icons": ["trade"],
+      "ratio": 1,
+      "token": "defense"
+    },
+    "description": "每有1贸易符号, 额外获得1防卫符号(游戏结束时不生效)",
+    "attack": 2
+  },
+  {
+    "age": "III",
+    "type": "knowledge",
+    "name": "蒸汽机",
+    "effect": {
+      "timing": "instant",
+      "type": "gain resources",
+      "provider": "supply",
+      "token": "industry",
+      "ratio": 1
+    },
+    "description": "每有1工业符号, 从公共区拿取1资源",
+    "industry": 2
+  },
+  {
+    "age": "III",
+    "type": "construction",
+    "name": "军事学院",
+    "effect": {
+      "timing": "temporary",
+      "type": "token buff",
+      "cards": ["government"],
+      "ratio": 1,
+      "token": "defense"
+    },
+    "description": "每有1政体, 额外获得1防卫符号(游戏结束时不生效)",
+    "attack": 2
+  },
+  {
+    "age": "III",
+    "type": "construction",
+    "name": "远洋码头",
+    "effect": {
+      "timing": "permanent",
+      "type": "token buff",
+      "tokens": {
+        "science": 1,
+        "industry": 1,
+        "culture": 1
+      }
+    },
+    "description": "1科技符号、1工业符号与1文化符号",
+    "trade": 2
+  },
+  {
+    "age": "III",
+    "type": "wonder",
+    "name": "泰姬陵",
+    "effect": {
+      "timing": "omega",
+      "type": "token buff",
+      "cards": ["knowledge", "construction", "military", "government"],
+      "ratio": 2,
+      "token": "culture"
+    },
+    "description": "每有1组知识、建筑、部队与政体, 额外获得2文化符号",
+    "culture": 1
+  },
+  {
+    "age": "III",
+    "type": "leader",
+    "name": "拿破仑",
+    "effect": {
+      "timing": "instant",
+      "type": "attack all",
+      "intent": "destroy card",
+      "cards": ["government"]
+    },
+    "description": "每位武力值比你少的玩家, 将最顶层的政体移出游戏",
+    "attack": 3
+  },
+  {
+    "age": "III",
+    "type": "military",
+    "name": "加农炮",
+    "effect": {
+      "timing": "instant",
+      "type": "attack",
+      "intent": "destroy card",
+      "cards": ["knowledge", "construction"]
+    },
+    "description": "指定一名武力值比你少的玩家, 将最顶层的知识或建筑移出游戏(由你选择)",
+    "attack": 2
+  },
+  {
+    "age": "III",
+    "type": "knowledge",
+    "name": "印刷术",
+    "effect": {
+      "timing": "turn",
+      "type": "get card",
+      "provider": "market",
+      "cards": ["knowledge"]
+    },
+    "description": "拿取中央1张未被投资的知识卡",
+    "science": 2
+  },
+  {
+    "age": "III",
+    "type": "leader",
+    "name": "哥伦布",
+    "effect": {
+      "timing": "turn",
+      "type": "get card",
+      "price": "self",
+      "provider": "deck"
+    },
+    "description": "将'哥伦布'移出游戏, 抽牌库顶的1张牌, 你得到那张卡牌",
+    "trade": 2
+  },
+  {
+    "age": "III",
+    "type": "wonder",
+    "name": "姬路城",
+    "effect": {
+      "timing": "omega",
+      "type": "token buff",
+      "cards": ["military"],
+      "ratio": 1,
+      "token": "culture"
+    },
+    "description": "每有1部队, 额外获得1文化符号",
+    "attack": 3
+  },
+  {
+    "age": "III",
+    "type": "government",
+    "name": "重商主义",
+    "effect": {
+      "timing": "permanent",
+      "type": "token buff",
+      "tokens": {
+        "harvest": 1,
+        "industry": 1,
+        "attack": 1
+      }
+    },
+    "description": "1农业符号、1工业符号和1军事符号",
+    "trade": 1
+  },
+  {
+    "age": "III",
+    "type": "government",
+    "name": "君主立宪",
+    "effect": {
+      "timing": "permanent",
+      "type": "token buff",
+      "tokens": {
+        "industry": 3
+      }
+    },
+    "description": "3工业符号",
+    "culture": 1
+  },
+  {
+    "age": "IV",
+    "type": "construction",
+    "name": "证券交易所",
+    "effect": {
+      "timing": "permanent",
+      "type": "token buff",
+      "tokens": {
+        "science": 2,
+        "industry": 2
+      }
+    },
+    "description": "2科技符号与2工业符号",
+    "trade": 3
+  },
+  {
+    "age": "IV",
+    "type": "knowledge",
+    "name": "计算机",
+    "effect": {
+      "timing": "turn",
+      "type": "get card",
+      "price": "leader",
+      "provider": "deck"
+    },
+    "description": "将1张你的领袖移出游戏, 抽取牌库顶的第一张牌, 得到那张卡片",
+    "science": 3
+  },
+  {
+    "age": "IV",
+    "type": "leader",
+    "name": "爱因斯坦",
+    "effect": {
+      "timing": "omega",
+      "type": "token buff",
+      "cards": ["knowledge"],
+      "ratio": 1,
+      "token": "culture"
+    },
+    "description": "每有1知识, 额外获得1文化符号",
+    "science": 3
+  },
+  {
+    "age": "IV",
+    "type": "government",
+    "name": "均富经济",
+    "effect": {
+      "timing": "instant",
+      "type": "communism"
+    },
+    "description": "将所有玩家的资源收到公共区后, 均分给每一玩家(包括你), 无法均分的资源置于公共区",
+    "industry": 2
+  },
+  {
+    "age": "IV",
+    "type": "construction",
+    "name": "工厂",
+    "effect": {
+      "timing": "permanent",
+      "type": "token buff",
+      "tokens": {
+        "attack": 3
+      }
+    },
+    "description": "3军事符号",
+    "industry": 3
+  },
+  {
+    "age": "IV",
+    "type": "military",
+    "name": "战斗机",
+    "effect": {
+      "timing": "instant",
+      "type": "attack all",
+      "intent": "destroy card",
+      "cards": ["knowledge", "construction"]
+    },
+    "description": "每位武力值比你少的玩家, 将最顶层的知识或建筑移出游戏(由你逐个选择)",
+    "attack": 3
+  },
+  {
+    "age": "IV",
+    "type": "leader",
+    "name": "甘地",
+    "effect": {
+      "timing": "permanent",
+      "type": "defense buff"
+    },
+    "description": "其他玩家执行'attack'效果时不会影响你, 如果你取得'attack'的卡片, 不执行攻击效果",
+    "culture": 3
+  },
+  {
+    "age": "IV",
+    "type": "wonder",
+    "name": "曼哈顿计划",
+    "effect": {
+      "timing": "instant",
+      "type": "attack all",
+      "intent": "destroy wonder"
+    },
+    "description": "每位武力值比你少的玩家, 将1奇观移出游戏(由你选择)",
+    "defense": 6
+  },
+  {
+    "age": "IV",
+    "type": "wonder",
+    "name": "埃菲尔铁塔",
+    "effect": {
+      "timing": "omega",
+      "type": "token buff",
+      "icons": ["industry"],
+      "ratio": 0.5,
+      "token": "culture"
+    },
+    "description": "每有2工业符号, 额外获得1文化符号",
+    "industry": 2
+  },
+  {
+    "age": "IV",
+    "type": "knowledge",
+    "name": "机械化耕作",
+    "effect": {
+      "timing": "instant",
+      "type": "gain resources",
+      "provider": "out",
+      "token": "harvest",
+      "ratio": 1
+    },
+    "description": "每有1农业符号, 从场外拿取1资源",
+    "harvest": 3
+  },
+  {
+    "age": "IV",
+    "type": "military",
+    "name": "坦克",
+    "effect": {
+      "timing": "instant",
+      "type": "attack",
+      "intent": "destroy wonder"
+    },
+    "description": "指定一名武力值比你少的玩家, 将1奇观移出游戏(由你选择)",
+    "attack": 3
+  },
+  {
+    "age": "IV",
+    "type": "government",
+    "name": "自由民主",
+    "effect": {
+      "timing": "permanent",
+      "type": "token buff",
+      "tokens": {
+        "culture": 3
+      }
+    },
+    "description": "3文化符号",
+    "science": 2
+  },
+  {
+    "age": "V",
+    "type": "knowledge",
+    "name": "人造卫星",
+    "effect": {
+      "timing": "instant",
+      "type": "get card",
+      "provider": "deck"
+    },
+    "description": "抽牌库顶的1张牌, 得到那张卡牌",
+    "defense": 4
+  },
+  {
+    "age": "V",
+    "type": "construction",
+    "name": "核能发电厂",
+    "effect": {
+      "timing": "permanent",
+      "type": "token buff",
+      "tokens": {
+        "science": 4
+      }
+    },
+    "description": "4科技符号",
+    "industry": 4
+  },
+  {
+    "age": "V",
+    "type": "leader",
+    "name": "约翰列侬",
+    "effect": {
+      "timing": "instant",
+      "type": "john lennon"
+    },
+    "description": "将1张你最顶层的部队移出游戏, 抽牌库顶的第一张牌, 得到那张卡片。如果你没有部队, 不执行能力, 直接移除'约翰列侬'",
+    "culture": 2
+  },
+  {
+    "age": "V",
+    "type": "government",
+    "name": "资本主义",
+    "effect": {
+      "timing": "omega",
+      "type": "token buff",
+      "icons": ["trade"],
+      "ratio": 1,
+      "token": "culture"
+    },
+    "description": "每有1贸易符号, 额外获得1文化符号",
+    "trade": 2
+  },
+  {
+    "age": "V",
+    "type": "military",
+    "name": "喷射战机",
+    "effect": {
+      "timing": "instant",
+      "type": "attack all",
+      "intent": "destroy card",
+      "cards": ["knowledge", "construction"]
+    },
+    "description": "每位武力值比你少的玩家, 将最顶层的知识与建筑移出游戏",
+    "attack": 5
+  },
+  {
+    "age": "V",
+    "type": "wonder",
+    "name": "阿波罗计划",
+    "effect": {
+      "timing": "omega",
+      "type": "token buff",
+      "icons": ["science"],
+      "ratio": 1,
+      "token": "culture"
+    },
+    "description": "每有1科技符号, 额外获得1文化符号"
+  },
+  {
+    "age": "V",
+    "type": "wonder",
+    "name": "互联网",
+    "effect": {
+      "timing": "omega",
+      "type": "token buff",
+      "tokens": {
+        "culture": 4
+      }
+    },
+    "description": "4文化",
+    "trade": 4
+  },
+  {
+    "age": "未来",
+    "type": "wonder",
+    "name": "未来",
+    "effect": {
+      "timing": "instant",
+      "type": "omega"
+    },
+    "description": "当'未来'进入中央牌列或由玩家取得时, 游戏立刻结束",
+    "culture": 6
+  }
+]

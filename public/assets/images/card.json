@@ -1,0 +1,1806 @@
+{
+	"textures": [
+		{
+			"image": "card-0.png",
+			"format": "RGBA8888",
+			"size": {
+				"w": 2016,
+				"h": 1894
+			},
+			"scale": 1,
+			"frames": [
+				{
+					"filename": "机械化耕作",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 250,
+						"h": 384
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 250,
+						"h": 384
+					},
+					"frame": {
+						"x": 1,
+						"y": 1,
+						"w": 250,
+						"h": 384
+					}
+				},
+				{
+					"filename": "A",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 250,
+						"h": 375
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 250,
+						"h": 375
+					},
+					"frame": {
+						"x": 1,
+						"y": 387,
+						"w": 250,
+						"h": 375
+					}
+				},
+				{
+					"filename": "I",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 250,
+						"h": 375
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 250,
+						"h": 375
+					},
+					"frame": {
+						"x": 1,
+						"y": 764,
+						"w": 250,
+						"h": 375
+					}
+				},
+				{
+					"filename": "II",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 250,
+						"h": 375
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 250,
+						"h": 375
+					},
+					"frame": {
+						"x": 1,
+						"y": 1141,
+						"w": 250,
+						"h": 375
+					}
+				},
+				{
+					"filename": "III",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 250,
+						"h": 375
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 250,
+						"h": 375
+					},
+					"frame": {
+						"x": 1,
+						"y": 1518,
+						"w": 250,
+						"h": 375
+					}
+				},
+				{
+					"filename": "IV",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 250,
+						"h": 375
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 250,
+						"h": 375
+					},
+					"frame": {
+						"x": 253,
+						"y": 1,
+						"w": 250,
+						"h": 375
+					}
+				},
+				{
+					"filename": "S",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 250,
+						"h": 375
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 250,
+						"h": 375
+					},
+					"frame": {
+						"x": 505,
+						"y": 1,
+						"w": 250,
+						"h": 375
+					}
+				},
+				{
+					"filename": "V",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 250,
+						"h": 375
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 250,
+						"h": 375
+					},
+					"frame": {
+						"x": 757,
+						"y": 1,
+						"w": 250,
+						"h": 375
+					}
+				},
+				{
+					"filename": "互联网",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 250,
+						"h": 375
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 250,
+						"h": 375
+					},
+					"frame": {
+						"x": 1009,
+						"y": 1,
+						"w": 250,
+						"h": 375
+					}
+				},
+				{
+					"filename": "亚里士多德",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 250,
+						"h": 375
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 250,
+						"h": 375
+					},
+					"frame": {
+						"x": 1261,
+						"y": 1,
+						"w": 250,
+						"h": 375
+					}
+				},
+				{
+					"filename": "人工智能",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 250,
+						"h": 375
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 250,
+						"h": 375
+					},
+					"frame": {
+						"x": 1513,
+						"y": 1,
+						"w": 250,
+						"h": 375
+					}
+				},
+				{
+					"filename": "人造卫星",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 250,
+						"h": 375
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 250,
+						"h": 375
+					},
+					"frame": {
+						"x": 1765,
+						"y": 1,
+						"w": 250,
+						"h": 375
+					}
+				},
+				{
+					"filename": "修道院",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 250,
+						"h": 375
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 250,
+						"h": 375
+					},
+					"frame": {
+						"x": 253,
+						"y": 378,
+						"w": 250,
+						"h": 375
+					}
+				},
+				{
+					"filename": "兽力耕作",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 250,
+						"h": 375
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 250,
+						"h": 375
+					},
+					"frame": {
+						"x": 253,
+						"y": 755,
+						"w": 250,
+						"h": 375
+					}
+				},
+				{
+					"filename": "军事学院",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 250,
+						"h": 375
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 250,
+						"h": 375
+					},
+					"frame": {
+						"x": 253,
+						"y": 1132,
+						"w": 250,
+						"h": 375
+					}
+				},
+				{
+					"filename": "军事政权",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 250,
+						"h": 375
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 250,
+						"h": 375
+					},
+					"frame": {
+						"x": 253,
+						"y": 1509,
+						"w": 250,
+						"h": 375
+					}
+				},
+				{
+					"filename": "军营",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 250,
+						"h": 375
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 250,
+						"h": 375
+					},
+					"frame": {
+						"x": 505,
+						"y": 378,
+						"w": 250,
+						"h": 375
+					}
+				},
+				{
+					"filename": "农业社会",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 250,
+						"h": 375
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 250,
+						"h": 375
+					},
+					"frame": {
+						"x": 505,
+						"y": 755,
+						"w": 250,
+						"h": 375
+					}
+				},
+				{
+					"filename": "切格瓦拉",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 250,
+						"h": 375
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 250,
+						"h": 375
+					},
+					"frame": {
+						"x": 505,
+						"y": 1132,
+						"w": 250,
+						"h": 375
+					}
+				},
+				{
+					"filename": "剑士",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 250,
+						"h": 375
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 250,
+						"h": 375
+					},
+					"frame": {
+						"x": 505,
+						"y": 1509,
+						"w": 250,
+						"h": 375
+					}
+				},
+				{
+					"filename": "加农炮",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 250,
+						"h": 375
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 250,
+						"h": 375
+					},
+					"frame": {
+						"x": 757,
+						"y": 378,
+						"w": 250,
+						"h": 375
+					}
+				},
+				{
+					"filename": "印刷术",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 250,
+						"h": 375
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 250,
+						"h": 375
+					},
+					"frame": {
+						"x": 1009,
+						"y": 378,
+						"w": 250,
+						"h": 375
+					}
+				},
+				{
+					"filename": "君主立宪",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 250,
+						"h": 375
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 250,
+						"h": 375
+					},
+					"frame": {
+						"x": 1261,
+						"y": 378,
+						"w": 250,
+						"h": 375
+					}
+				},
+				{
+					"filename": "君权神授",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 250,
+						"h": 375
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 250,
+						"h": 375
+					},
+					"frame": {
+						"x": 1513,
+						"y": 378,
+						"w": 250,
+						"h": 375
+					}
+				},
+				{
+					"filename": "吴哥窟",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 250,
+						"h": 375
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 250,
+						"h": 375
+					},
+					"frame": {
+						"x": 1765,
+						"y": 378,
+						"w": 250,
+						"h": 375
+					}
+				},
+				{
+					"filename": "哥伦布",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 250,
+						"h": 375
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 250,
+						"h": 375
+					},
+					"frame": {
+						"x": 757,
+						"y": 755,
+						"w": 250,
+						"h": 375
+					}
+				},
+				{
+					"filename": "哲学",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 250,
+						"h": 375
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 250,
+						"h": 375
+					},
+					"frame": {
+						"x": 757,
+						"y": 1132,
+						"w": 250,
+						"h": 375
+					}
+				},
+				{
+					"filename": "喷射战机",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 250,
+						"h": 375
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 250,
+						"h": 375
+					},
+					"frame": {
+						"x": 757,
+						"y": 1509,
+						"w": 250,
+						"h": 375
+					}
+				},
+				{
+					"filename": "均富经济",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 250,
+						"h": 375
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 250,
+						"h": 375
+					},
+					"frame": {
+						"x": 1009,
+						"y": 755,
+						"w": 250,
+						"h": 375
+					}
+				},
+				{
+					"filename": "坦克",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 250,
+						"h": 375
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 250,
+						"h": 375
+					},
+					"frame": {
+						"x": 1261,
+						"y": 755,
+						"w": 250,
+						"h": 375
+					}
+				},
+				{
+					"filename": "埃菲尔铁塔",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 250,
+						"h": 375
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 250,
+						"h": 375
+					},
+					"frame": {
+						"x": 1513,
+						"y": 755,
+						"w": 250,
+						"h": 375
+					}
+				},
+				{
+					"filename": "城堡",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 250,
+						"h": 375
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 250,
+						"h": 375
+					},
+					"frame": {
+						"x": 1765,
+						"y": 755,
+						"w": 250,
+						"h": 375
+					}
+				},
+				{
+					"filename": "城邦共和",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 250,
+						"h": 375
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 250,
+						"h": 375
+					},
+					"frame": {
+						"x": 1009,
+						"y": 1132,
+						"w": 250,
+						"h": 375
+					}
+				},
+				{
+					"filename": "大禹",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 250,
+						"h": 375
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 250,
+						"h": 375
+					},
+					"frame": {
+						"x": 1009,
+						"y": 1509,
+						"w": 250,
+						"h": 375
+					}
+				},
+				{
+					"filename": "天文学",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 250,
+						"h": 375
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 250,
+						"h": 375
+					},
+					"frame": {
+						"x": 1261,
+						"y": 1132,
+						"w": 250,
+						"h": 375
+					}
+				},
+				{
+					"filename": "姬路城",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 250,
+						"h": 375
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 250,
+						"h": 375
+					},
+					"frame": {
+						"x": 1261,
+						"y": 1509,
+						"w": 250,
+						"h": 375
+					}
+				},
+				{
+					"filename": "孔子",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 250,
+						"h": 375
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 250,
+						"h": 375
+					},
+					"frame": {
+						"x": 1513,
+						"y": 1132,
+						"w": 250,
+						"h": 375
+					}
+				},
+				{
+					"filename": "官僚体系",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 250,
+						"h": 375
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 250,
+						"h": 375
+					},
+					"frame": {
+						"x": 1765,
+						"y": 1132,
+						"w": 250,
+						"h": 375
+					}
+				},
+				{
+					"filename": "封建制度",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 250,
+						"h": 375
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 250,
+						"h": 375
+					},
+					"frame": {
+						"x": 1513,
+						"y": 1509,
+						"w": 250,
+						"h": 375
+					}
+				},
+				{
+					"filename": "工厂",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 250,
+						"h": 375
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 250,
+						"h": 375
+					},
+					"frame": {
+						"x": 1765,
+						"y": 1509,
+						"w": 250,
+						"h": 375
+					}
+				}
+			]
+		},
+		{
+			"image": "card-1.png",
+			"format": "RGBA8888",
+			"size": {
+				"w": 2016,
+				"h": 1885
+			},
+			"scale": 1,
+			"frames": [
+				{
+					"filename": "工艺部落",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 250,
+						"h": 375
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 250,
+						"h": 375
+					},
+					"frame": {
+						"x": 1,
+						"y": 1,
+						"w": 250,
+						"h": 375
+					}
+				},
+				{
+					"filename": "弓箭手",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 250,
+						"h": 375
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 250,
+						"h": 375
+					},
+					"frame": {
+						"x": 1,
+						"y": 378,
+						"w": 250,
+						"h": 375
+					}
+				},
+				{
+					"filename": "弩兵",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 250,
+						"h": 375
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 250,
+						"h": 375
+					},
+					"frame": {
+						"x": 1,
+						"y": 755,
+						"w": 250,
+						"h": 375
+					}
+				},
+				{
+					"filename": "成吉思汗",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 250,
+						"h": 375
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 250,
+						"h": 375
+					},
+					"frame": {
+						"x": 1,
+						"y": 1132,
+						"w": 250,
+						"h": 375
+					}
+				},
+				{
+					"filename": "战士",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 250,
+						"h": 375
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 250,
+						"h": 375
+					},
+					"frame": {
+						"x": 1,
+						"y": 1509,
+						"w": 250,
+						"h": 375
+					}
+				},
+				{
+					"filename": "战斗机",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 250,
+						"h": 375
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 250,
+						"h": 375
+					},
+					"frame": {
+						"x": 253,
+						"y": 1,
+						"w": 250,
+						"h": 375
+					}
+				},
+				{
+					"filename": "护卫舰",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 250,
+						"h": 375
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 250,
+						"h": 375
+					},
+					"frame": {
+						"x": 505,
+						"y": 1,
+						"w": 250,
+						"h": 375
+					}
+				},
+				{
+					"filename": "拉美西斯二世",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 250,
+						"h": 375
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 250,
+						"h": 375
+					},
+					"frame": {
+						"x": 757,
+						"y": 1,
+						"w": 250,
+						"h": 375
+					}
+				},
+				{
+					"filename": "拿破仑",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 250,
+						"h": 375
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 250,
+						"h": 375
+					},
+					"frame": {
+						"x": 1009,
+						"y": 1,
+						"w": 250,
+						"h": 375
+					}
+				},
+				{
+					"filename": "改革开放",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 250,
+						"h": 375
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 250,
+						"h": 375
+					},
+					"frame": {
+						"x": 1261,
+						"y": 1,
+						"w": 250,
+						"h": 375
+					}
+				},
+				{
+					"filename": "曼哈顿计划",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 250,
+						"h": 375
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 250,
+						"h": 375
+					},
+					"frame": {
+						"x": 1513,
+						"y": 1,
+						"w": 250,
+						"h": 375
+					}
+				},
+				{
+					"filename": "未来",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 250,
+						"h": 375
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 250,
+						"h": 375
+					},
+					"frame": {
+						"x": 1765,
+						"y": 1,
+						"w": 250,
+						"h": 375
+					}
+				},
+				{
+					"filename": "杰內大清真寺",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 250,
+						"h": 375
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 250,
+						"h": 375
+					},
+					"frame": {
+						"x": 253,
+						"y": 378,
+						"w": 250,
+						"h": 375
+					}
+				},
+				{
+					"filename": "查士丁尼一世",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 250,
+						"h": 375
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 250,
+						"h": 375
+					},
+					"frame": {
+						"x": 253,
+						"y": 755,
+						"w": 250,
+						"h": 375
+					}
+				},
+				{
+					"filename": "核能发电厂",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 250,
+						"h": 375
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 250,
+						"h": 375
+					},
+					"frame": {
+						"x": 253,
+						"y": 1132,
+						"w": 250,
+						"h": 375
+					}
+				},
+				{
+					"filename": "泰姬陵",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 250,
+						"h": 375
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 250,
+						"h": 375
+					},
+					"frame": {
+						"x": 253,
+						"y": 1509,
+						"w": 250,
+						"h": 375
+					}
+				},
+				{
+					"filename": "灌溉",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 250,
+						"h": 375
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 250,
+						"h": 375
+					},
+					"frame": {
+						"x": 505,
+						"y": 378,
+						"w": 250,
+						"h": 375
+					}
+				},
+				{
+					"filename": "灯塔",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 250,
+						"h": 375
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 250,
+						"h": 375
+					},
+					"frame": {
+						"x": 505,
+						"y": 755,
+						"w": 250,
+						"h": 375
+					}
+				},
+				{
+					"filename": "爱因斯坦",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 250,
+						"h": 375
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 250,
+						"h": 375
+					},
+					"frame": {
+						"x": 505,
+						"y": 1132,
+						"w": 250,
+						"h": 375
+					}
+				},
+				{
+					"filename": "狩猎部落",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 250,
+						"h": 375
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 250,
+						"h": 375
+					},
+					"frame": {
+						"x": 505,
+						"y": 1509,
+						"w": 250,
+						"h": 375
+					}
+				},
+				{
+					"filename": "甘地",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 250,
+						"h": 375
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 250,
+						"h": 375
+					},
+					"frame": {
+						"x": 757,
+						"y": 378,
+						"w": 250,
+						"h": 375
+					}
+				},
+				{
+					"filename": "神庙",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 250,
+						"h": 375
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 250,
+						"h": 375
+					},
+					"frame": {
+						"x": 1009,
+						"y": 378,
+						"w": 250,
+						"h": 375
+					}
+				},
+				{
+					"filename": "神机营",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 250,
+						"h": 375
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 250,
+						"h": 375
+					},
+					"frame": {
+						"x": 1261,
+						"y": 378,
+						"w": 250,
+						"h": 375
+					}
+				},
+				{
+					"filename": "空中花园",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 250,
+						"h": 375
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 250,
+						"h": 375
+					},
+					"frame": {
+						"x": 1513,
+						"y": 378,
+						"w": 250,
+						"h": 375
+					}
+				},
+				{
+					"filename": "紫禁城",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 250,
+						"h": 375
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 250,
+						"h": 375
+					},
+					"frame": {
+						"x": 1765,
+						"y": 378,
+						"w": 250,
+						"h": 375
+					}
+				},
+				{
+					"filename": "约翰列侬",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 250,
+						"h": 375
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 250,
+						"h": 375
+					},
+					"frame": {
+						"x": 757,
+						"y": 755,
+						"w": 250,
+						"h": 375
+					}
+				},
+				{
+					"filename": "翰林院",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 250,
+						"h": 375
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 250,
+						"h": 375
+					},
+					"frame": {
+						"x": 757,
+						"y": 1132,
+						"w": 250,
+						"h": 375
+					}
+				},
+				{
+					"filename": "自由民主",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 250,
+						"h": 375
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 250,
+						"h": 375
+					},
+					"frame": {
+						"x": 757,
+						"y": 1509,
+						"w": 250,
+						"h": 375
+					}
+				},
+				{
+					"filename": "蒸汽机",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 250,
+						"h": 375
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 250,
+						"h": 375
+					},
+					"frame": {
+						"x": 1009,
+						"y": 755,
+						"w": 250,
+						"h": 375
+					}
+				},
+				{
+					"filename": "虔信民族",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 250,
+						"h": 375
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 250,
+						"h": 375
+					},
+					"frame": {
+						"x": 1261,
+						"y": 755,
+						"w": 250,
+						"h": 375
+					}
+				},
+				{
+					"filename": "计算机",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 250,
+						"h": 375
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 250,
+						"h": 375
+					},
+					"frame": {
+						"x": 1513,
+						"y": 755,
+						"w": 250,
+						"h": 375
+					}
+				},
+				{
+					"filename": "证券交易所",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 250,
+						"h": 375
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 250,
+						"h": 375
+					},
+					"frame": {
+						"x": 1765,
+						"y": 755,
+						"w": 250,
+						"h": 375
+					}
+				},
+				{
+					"filename": "贸易民族",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 250,
+						"h": 375
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 250,
+						"h": 375
+					},
+					"frame": {
+						"x": 1009,
+						"y": 1132,
+						"w": 250,
+						"h": 375
+					}
+				},
+				{
+					"filename": "资本主义",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 250,
+						"h": 375
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 250,
+						"h": 375
+					},
+					"frame": {
+						"x": 1009,
+						"y": 1509,
+						"w": 250,
+						"h": 375
+					}
+				},
+				{
+					"filename": "远古贵族",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 250,
+						"h": 375
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 250,
+						"h": 375
+					},
+					"frame": {
+						"x": 1261,
+						"y": 1132,
+						"w": 250,
+						"h": 375
+					}
+				},
+				{
+					"filename": "远洋码头",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 250,
+						"h": 375
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 250,
+						"h": 375
+					},
+					"frame": {
+						"x": 1261,
+						"y": 1509,
+						"w": 250,
+						"h": 375
+					}
+				},
+				{
+					"filename": "造纸",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 250,
+						"h": 375
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 250,
+						"h": 375
+					},
+					"frame": {
+						"x": 1513,
+						"y": 1132,
+						"w": 250,
+						"h": 375
+					}
+				},
+				{
+					"filename": "重商主义",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 250,
+						"h": 375
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 250,
+						"h": 375
+					},
+					"frame": {
+						"x": 1765,
+						"y": 1132,
+						"w": 250,
+						"h": 375
+					}
+				},
+				{
+					"filename": "金字塔",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 250,
+						"h": 375
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 250,
+						"h": 375
+					},
+					"frame": {
+						"x": 1513,
+						"y": 1509,
+						"w": 250,
+						"h": 375
+					}
+				},
+				{
+					"filename": "铁器",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 250,
+						"h": 375
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 250,
+						"h": 375
+					},
+					"frame": {
+						"x": 1765,
+						"y": 1509,
+						"w": 250,
+						"h": 375
+					}
+				}
+			]
+		},
+		{
+			"image": "card-2.png",
+			"format": "RGBA8888",
+			"size": {
+				"w": 252,
+				"h": 1433
+			},
+			"scale": 1,
+			"frames": [
+				{
+					"filename": "长城",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 250,
+						"h": 375
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 250,
+						"h": 375
+					},
+					"frame": {
+						"x": 1,
+						"y": 1,
+						"w": 250,
+						"h": 375
+					}
+				},
+				{
+					"filename": "阿波罗计划",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 250,
+						"h": 375
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 250,
+						"h": 375
+					},
+					"frame": {
+						"x": 1,
+						"y": 378,
+						"w": 250,
+						"h": 375
+					}
+				},
+				{
+					"filename": "骑士",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 250,
+						"h": 375
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 250,
+						"h": 375
+					},
+					"frame": {
+						"x": 1,
+						"y": 755,
+						"w": 250,
+						"h": 375
+					}
+				},
+				{
+					"filename": "placeholder",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 200,
+						"h": 300
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 200,
+						"h": 300
+					},
+					"frame": {
+						"x": 1,
+						"y": 1132,
+						"w": 200,
+						"h": 300
+					}
+				}
+			]
+		}
+	],
+	"meta": {
+		"app": "https://www.codeandweb.com/texturepacker",
+		"version": "3.0",
+		"smartupdate": "$TexturePacker:SmartUpdate:985ebf5d771c55e5aec4d25c759dd902:8578e0a19ea310a704cc93026fe0aa04:4ceb9efdf09d5b7cfdb79acfff5fe351$"
+	}
+}

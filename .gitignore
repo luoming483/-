@@ -1,0 +1,15 @@
+node_modules/
+dist/
+offline-dist/
+test-results/
+.env*
+.local-key
+*.local
+*.db
+*.db-*
+*.sqlite*
+*.log
+*.zip
+.DS_Store
+.vscode/
+.idea/

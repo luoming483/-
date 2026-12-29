@@ -1,0 +1,24 @@
+{
+  "name": "flow-of-history-hotseat",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "build": "node build.mjs",
+    "test": "node tests/hotseat.cjs --endgame"
+  },
+  "dependencies": {
+    "element-plus": "2.14.10",
+    "phaser": "3.90.0",
+    "vue": "3.5.48"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-vue": "5.2.4",
+    "unplugin-vue-components": "0.27.5",
+    "vite": "5.4.21",
+    "playwright-core": "1.56.1"
+  }
+}
